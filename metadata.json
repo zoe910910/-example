@@ -1,0 +1,6 @@
+{
+  "name": "寶隆短影音腳本與 A/B 測試助手",
+  "description": "將核准賣點轉為可拍攝的 15–30 秒 A/B 短影音分鏡腳本，內建秒數與禁用宣稱驗證、人工審稿追蹤與安全轉換率分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
